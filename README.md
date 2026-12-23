@@ -18,3 +18,5 @@ This project helps to manage student records like adding students, viewing stude
 ## How to Run
 1. Open project folder
 2. Run node app.js
+## Future Update
+- Search student by name will be added
